@@ -1,1 +1,1 @@
-# .github
+# UCP and CIAF repositories
